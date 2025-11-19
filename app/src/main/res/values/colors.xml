@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="grey_200">#FFEEEEEE</color>
+    <color name="grey_500">#FF9E9E9E</color>
+    <color name="grey_700">#FF616161</color>
+    <color name="light_grey">#D3D3D3</color>
+
+    <!-- New light green color scheme -->
+    <color name="green_200">#A5D6A7</color>
+    <color name="green_500">#6FB173</color>
+    <color name="green_700">#75BD79</color>
+    <color name="green_900">#4CF456</color>
+    <color name="light_green">#E8F5E9</color>
+    <color name="accent_green">#6FB173</color>
+</resources>
